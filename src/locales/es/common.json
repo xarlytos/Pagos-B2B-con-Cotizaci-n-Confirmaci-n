@@ -1,0 +1,90 @@
+{
+  "navigation": {
+    "newPayment": "Nuevo Pago",
+    "history": "Historial",
+    "track": "Seguir"
+  },
+  "payment": {
+    "amount": "Importe",
+    "currency": "Moneda",
+    "network": "Red",
+    "priority": "Prioridad",
+    "address": "Dirección del Destinatario",
+    "memo": "Memo (opcional)",
+    "getQuote": "Obtener Cotización",
+    "confirm": "Confirmar Pago",
+    "confirmPayment": "Confirmar Pago",
+    "cancel": "Cancelar",
+    "print": "Imprimir Recibo",
+    "copy": "Copiar",
+    "copied": "¡Copiado!",
+    "viewReceipt": "Ver Recibo",
+    "trackPayment": "Seguir Pago"
+  },
+  "quote": {
+    "fee": "Comisión",
+    "total": "Total",
+    "eta": "Tiempo Estimado",
+    "route": "Ruta",
+    "expiresIn": "Expira en",
+    "expired": "Cotización expirada",
+    "loading": "Obteniendo cotización...",
+    "error": "Error al obtener cotización"
+  },
+  "states": {
+    "draft": "Borrador",
+    "quoted": "Cotizado",
+    "broadcasting": "Transmitiendo",
+    "confirmed": "Confirmado",
+    "failed": "Fallido"
+  },
+  "networks": {
+    "EVM_L2": "EVM Capa 2",
+    "SUI": "Red Sui"
+  },
+  "priorities": {
+    "COST": "Optimizado por Costo",
+    "TIME": "Optimizado por Tiempo"
+  },
+  "timeline": {
+    "created": "Pago Creado",
+    "broadcasting": "Transmitiendo a la Red",
+    "confirmed": "Pago Confirmado",
+    "failed": "Pago Fallido"
+  },
+  "history": {
+    "title": "Historial de Pagos",
+    "filters": "Filtros",
+    "state": "Estado",
+    "dateFrom": "Fecha Desde",
+    "dateTo": "Fecha Hasta",
+    "clear": "Limpiar Filtros",
+    "export": "Exportar CSV",
+    "noResults": "No se encontraron pagos",
+    "loading": "Cargando pagos..."
+  },
+  "receipt": {
+    "title": "Recibo de Pago",
+    "paymentId": "ID de Pago",
+    "date": "Fecha",
+    "recipient": "Destinatario",
+    "transactionHash": "Hash de Transacción",
+    "breakdown": "Desglose de Comisiones",
+    "baseFee": "Comisión Base",
+    "networkFee": "Comisión de Red"
+  },
+  "errors": {
+    "required": "Este campo es obligatorio",
+    "invalidAmount": "Importe inválido",
+    "invalidAddress": "Dirección inválida para la red seleccionada",
+    "memoTooLong": "El memo debe tener 140 caracteres o menos",
+    "quoteExpired": "La cotización ha expirado, por favor obtenga una nueva",
+    "paymentFailed": "El pago falló, por favor intente de nuevo"
+  },
+  "accessibility": {
+    "countdown": "La cotización expira en {{time}}",
+    "loading": "Cargando",
+    "error": "Error",
+    "success": "Éxito"
+  }
+}

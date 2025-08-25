@@ -1,0 +1,90 @@
+{
+  "navigation": {
+    "newPayment": "New Payment",
+    "history": "History",
+    "track": "Track"
+  },
+  "payment": {
+    "amount": "Amount",
+    "currency": "Currency",
+    "network": "Network",
+    "priority": "Priority",
+    "address": "Recipient Address",
+    "memo": "Memo (optional)",
+    "getQuote": "Get Quote",
+    "confirm": "Confirm Payment",
+    "confirmPayment": "Confirm Payment",
+    "cancel": "Cancel",
+    "print": "Print Receipt",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "viewReceipt": "View Receipt",
+    "trackPayment": "Track Payment"
+  },
+  "quote": {
+    "fee": "Fee",
+    "total": "Total",
+    "eta": "ETA",
+    "route": "Route",
+    "expiresIn": "Expires in",
+    "expired": "Quote expired",
+    "loading": "Getting quote...",
+    "error": "Failed to get quote"
+  },
+  "states": {
+    "draft": "Draft",
+    "quoted": "Quoted",
+    "broadcasting": "Broadcasting",
+    "confirmed": "Confirmed",
+    "failed": "Failed"
+  },
+  "networks": {
+    "EVM_L2": "EVM Layer 2",
+    "SUI": "Sui Network"
+  },
+  "priorities": {
+    "COST": "Cost Optimized",
+    "TIME": "Time Optimized"
+  },
+  "timeline": {
+    "created": "Payment Created",
+    "broadcasting": "Broadcasting to Network",
+    "confirmed": "Payment Confirmed",
+    "failed": "Payment Failed"
+  },
+  "history": {
+    "title": "Payment History",
+    "filters": "Filters",
+    "state": "State",
+    "dateFrom": "From Date",
+    "dateTo": "To Date",
+    "clear": "Clear Filters",
+    "export": "Export CSV",
+    "noResults": "No payments found",
+    "loading": "Loading payments..."
+  },
+  "receipt": {
+    "title": "Payment Receipt",
+    "paymentId": "Payment ID",
+    "date": "Date",
+    "recipient": "Recipient",
+    "transactionHash": "Transaction Hash",
+    "breakdown": "Fee Breakdown",
+    "baseFee": "Base Fee",
+    "networkFee": "Network Fee"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidAmount": "Invalid amount",
+    "invalidAddress": "Invalid address for selected network",
+    "memoTooLong": "Memo must be 140 characters or less",
+    "quoteExpired": "Quote has expired, please get a new quote",
+    "paymentFailed": "Payment failed, please try again"
+  },
+  "accessibility": {
+    "countdown": "Quote expires in {{time}}",
+    "loading": "Loading",
+    "error": "Error",
+    "success": "Success"
+  }
+}
